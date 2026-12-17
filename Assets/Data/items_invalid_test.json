@@ -1,0 +1,7 @@
+{
+  "items": [
+    { "id": "", "itemName": "Без ID", "itemType": "Cabbage", "value": 1 },
+    { "id": "bad_type", "itemName": "Странный предмет", "itemType": "MagicSword", "value": 5 },
+    { "id": "bad_val", "itemName": "Нулевая капуста", "itemType": "Cabbage", "value": 0 }
+  ]
+}

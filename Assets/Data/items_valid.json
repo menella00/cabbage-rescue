@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "id": "cabbage_fresh",
+      "itemName": "Свежая капуста",
+      "itemType": "Cabbage",
+      "value": 1,
+      "description": "Отборный кочан капусты."
+    },
+    {
+      "id": "cabbage_golden",
+      "itemName": "Золотая капуста",
+      "itemType": "Cabbage",
+      "value": 2,
+      "description": "Редкий кочан, считается за два."
+    },
+    {
+      "id": "repair_kit",
+      "itemName": "Доски и гвозди",
+      "itemType": "RepairMaterial",
+      "value": 28,
+      "description": "Чинит тележку на 28 единиц прочности."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+* text=auto
+
+*.cs text diff=csharp
+*.shader text
+*.hlsl text
+*.json text
+*.md text
+
+*.meta -text
+*.unity -text
+*.prefab -text
+*.mat -text
+*.asset -text
+*.controller -text
+*.anim -text
+
+*.fbx binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.ttf binary
+*.otf binary
