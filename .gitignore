@@ -27,6 +27,10 @@ ExportedObj/
 *.mdb
 *.opendb
 *.VC.db
+*.slnx
+.vsconfig
+UpgradeLog.htm
+/Backup/
 
 *.pidb.meta
 *.pdb.meta
